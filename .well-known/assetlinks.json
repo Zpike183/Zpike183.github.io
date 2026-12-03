@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.zpike183.luces",
+    "sha256_cert_fingerprints": ["59:73:F5:52:19:37:74:75:5F:10:25:6A:E4:FE:82:E8:96:DA:00:F2:C8:E8:7A:D1:6D:28:30:8B:07:5B:2E:BA"]
+  }
+}]
